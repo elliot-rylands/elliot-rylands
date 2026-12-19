@@ -5,7 +5,7 @@
 
 <br>
 
-I'm a product designer who ships the code too. Sixteen years across healthcare, government, fintech and consumer brands, from a self-service hub used by 29 UK government departments to patient portals at Scan.com. These days I'm a Senior Product Designer at Jane, working out of Cochrane in the Canadian Rockies.
+I'm a product designer who ships the code too. Sixteen years across healthcare, government, fintech and consumer brands, from a self-service hub used by 29 UK government departments to patient portals at Scan.com. These days I'm a Designer at Jane, working out of Cochrane in the Canadian Rockies.
 
 Most of what lives here started as a question I'd rather answer by building than by mocking up.
 
