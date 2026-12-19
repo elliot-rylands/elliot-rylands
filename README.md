@@ -12,7 +12,7 @@ Most of what lives here started as a question I'd rather answer by building than
 ### Selected work
 
 <a href="https://github.com/elliot-rylands/component-lab"><img src="assets/component-lab-v3.gif" width="49%" alt="Component Lab: Figma buttons that actually click"></a>
-<a href="https://github.com/elliot-rylands/juice"><img src="assets/juice-film.gif" width="49%" alt="Juice: add life to your codebase"></a>
+<a href="https://github.com/elliot-rylands/juice"><img src="assets/juice-film-v2.gif" width="49%" alt="Juice: add life to your codebase"></a>
 <a href="https://github.com/elliot-rylands/mystic-analytics-releases"><img src="assets/mystic-analytics.gif" width="49%" alt="Mystic Analytics: what a pack really costs, before you open it"></a>
 <a href="https://github.com/elliot-rylands/tiger-studio"><img src="assets/tiger-studio.gif" width="49%" alt="Tiger Studio: big rock sounds, one knob"></a>
 
